@@ -10,6 +10,7 @@
 </p>
 <p align="center">
   <a href="https://firsthand-74uy.onrender.com">Website</a> ·
+  <a href="https://youtu.be/kWxWqsFRC2w">Watch the demo</a> ·
   <a href="https://firsthand-74uy.onrender.com/try.html">Try it in your browser</a> ·
   <a href="#install">Install</a> ·
   <a href="#architecture">Architecture</a>
@@ -20,6 +21,8 @@ Firsthand is a Chrome extension for Deaf people who sign. You sign to your camer
 **Everyone in the meeting gets to use their first language, ASL or English, without relying on typing or captions.**
 
 ![A meeting on the left and the Firsthand panel on the right, with the avatar signing a colleague's words](docs/screenshot-signing.png)
+
+**[Watch the demo video](https://youtu.be/kWxWqsFRC2w)** (1 min 38 s): a real Google Meet call, including a misread name being corrected.
 
 > **Trying it for the first time?** The [browser demo](https://firsthand-74uy.onrender.com/try.html) needs no installation or camera. Turn your sound on. The first load can take up to a minute while the server wakes.
 
